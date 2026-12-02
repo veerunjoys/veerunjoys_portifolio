@@ -335,7 +335,7 @@ const projects: Project[] = [
       backend: [PROJECT_SKILLS.node, PROJECT_SKILLS.express, PROJECT_SKILLS.mongo],
     },
     github: "https://github.com/veerunjoys/TicketBooking-frontend",
-    live: "https://ticket-booking-frontend-rho.vercel.app",
+    live: "https://tixhub-ruddy.vercel.app/",
     get content() {
       return (
         <div>

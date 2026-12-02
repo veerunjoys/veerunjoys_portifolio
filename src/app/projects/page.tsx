@@ -22,7 +22,7 @@ const PROJECTS = [
     id: 4,
     name: "Ticket Booking Application",
     description: `A MERN stack event ticket booking platform with wallet-based payments, live seat availability, and an admin dashboard for managing events, seats, and refunds.`,
-    link: "https://ticket-booking-frontend-rho.vercel.app",
+    link: "https://tixhub-ruddy.vercel.app/",
     images: [
       "/assets/projects-screenshots/ticket-booking/booking-tickets-online.webp",
     ],
